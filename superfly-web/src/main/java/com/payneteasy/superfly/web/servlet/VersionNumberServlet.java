@@ -2,7 +2,6 @@ package com.payneteasy.superfly.web.servlet;
 
 import com.payneteasy.superfly.service.SettingsService;
 import jakarta.servlet.ServletConfig;
-import org.checkerframework.checker.units.qual.C;
 import org.springframework.beans.factory.annotation.Autowired;
 
 import jakarta.servlet.ServletException;
